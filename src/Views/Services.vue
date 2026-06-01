@@ -2,9 +2,9 @@
 import { ref, onMounted, onUnmounted } from "vue"
 import { state, t } from "../i18n"
 import { RouterLink } from "vue-router"
-import serviceHero1 from "../Assets/Image/virunga.jpg"
+import serviceHero1 from "../Assets/Image/travel.jpg"
 import serviceHero2 from "../Assets/Image/akagera.jpg"
-import serviceHero3 from "../Assets/Image/travel.jpg"
+import serviceHero3 from "../Assets/Image/ihema.jpg"
 
 const serviceHeroImages = [serviceHero1, serviceHero2, serviceHero3]
 const currentHeroImage = ref(0)
