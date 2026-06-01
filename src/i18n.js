@@ -239,7 +239,7 @@ export const t = {
     quickLinks: "Quick Links",
     contactInfo: "Contact Info",
     locations: "Locations",
-    copyright: "2026 Visit Rwanda. All rights reserved.",
+    copyright: "2026 Done by SHEMA NGABO YVAN",
   },
 
   rw: {
@@ -464,7 +464,7 @@ export const t = {
     quickLinks: "Ihuza ryihuse",
     contactInfo: "Amakuru yo kutuvugisha",
     locations: "Aho gusura",
-    copyright: "2026 Visit Rwanda. Uburenganzira bwose burabitswe.",
+    copyright: "2026 Byakozwe na SHEMA NGABO YVAN",
   },
 
   fr: {
@@ -689,6 +689,6 @@ export const t = {
     quickLinks: "Liens rapides",
     contactInfo: "Contact",
     locations: "Lieux",
-    copyright: "2026 Visit Rwanda. Tous droits reserves.",
+    copyright: "2026 Faire par SHEMA NGABO YVAN",
   },
 }
