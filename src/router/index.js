@@ -10,7 +10,8 @@ import East from "../Views/Eastern.vue"
 import West from "../Views/Western.vue"
 import Kigali from "../Views/Kigali.vue"
 import Contact from "../Views/Contact.vue"
-
+import login from "../Views/login.vue"
+import Register from "../Views/register.vue"
 const routes = [
   {
     path: "/",
@@ -76,6 +77,20 @@ const routes = [
     name: "Contact",
     component: Contact,
   },
+{
+    path: "/login",
+    alias: "/login",
+    name: "login",
+    component: login,
+  },  
+{
+    path: "/register",
+    alias: "/register",
+    name: "register",
+    component: Register,
+  },  
+  
+
 ]
 
 const router = createRouter({

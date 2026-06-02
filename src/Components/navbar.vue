@@ -95,6 +95,13 @@ import { state, t } from "../i18n"
           {{ t[state.lang].contact }}
         </RouterLink>
       </li>
+      <li>
+        <RouterLink to="/login" class="bg-yellow-400 text-green-900 px-4 py-1 rounded font-semibold hover:bg-yellow-300">
+          {{ t[state.lang].login }}
+        </RouterLink>
+      </li>
+     
+
 
       <li>
         <select
